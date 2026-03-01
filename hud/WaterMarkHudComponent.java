@@ -88,7 +88,7 @@ public class WaterMarkHudComponent extends HudComponent {
 
    private float c() {
       if (this.ew == null) return 0.0F;
-      float sysW = this.ew.c("System", 13.0F);
+      float sysW = this.ew.c("Kanary", 13.0F);
       float iconW = this.iconFontOrNull != null ? this.iconFontOrNull.c("\uE001", 13.0F) : 0.0F;
       float f = 5.0F + sysW + (iconW > 0.0F ? 3.0F + iconW : 0.0F);
       f += this.d(this.aqr, this.Ih);
@@ -119,9 +119,9 @@ public class WaterMarkHudComponent extends HudComponent {
       builtrectangle.a(matrix4f, this.x, this.y, f);
       float f1 = this.x + 5.0F;
       float f2 = this.y + 6.5F - 1.0F;
-      BuiltText builttext = this.w(this.ew, "System", 13.0F, Color.WHITE);
+      BuiltText builttext = this.w(this.ew, "Kanary", 13.0F, Color.WHITE);
       if (builttext != null) builttext.a(matrix4f, f1, f2, f);
-      f1 += this.ew.c("System", 13.0F);
+      f1 += this.ew.c("Kanary", 13.0F);
       if (this.iconFontOrNull != null) {
          f1 += 3.0F;
          this.drawIcon(matrix4f, "\uE001", f1, f2, 13.0F, Color.WHITE, f);

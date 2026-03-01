@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.function.Supplier;
 import module.HudModule;
 import net.minecraft.client.MinecraftClient;
-import gui.GuiDdntRender;
+import gui.GuiKanaryRender;
 import net.minecraft.client.gui.DrawContext;
 import org.joml.Matrix4f;
 import render.BuiltLiquidGlass;
@@ -113,7 +113,7 @@ public class HudManager {
       drawcontext.getMatrices().push();
       drawcontext.getMatrices().scale(this.aqN, this.aqN, 1.0F);
       Matrix4f matrix4f = drawcontext.getMatrices().peek().getPositionMatrix();
-      GuiDdntRender.begin(drawcontext.getMatrices());
+      GuiKanaryRender.begin(drawcontext.getMatrices());
 
       for (HudEntry hudentry : this.entries) {
          if (hudentry.isVisible()) {
@@ -122,7 +122,7 @@ public class HudManager {
          }
       }
 
-      GuiDdntRender.end();
+      GuiKanaryRender.end();
       drawcontext.getMatrices().pop();
    }
 

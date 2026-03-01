@@ -1,9 +1,9 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" factoryName="Application" name="Fabric Client" type="Application">
     <option name="MAIN_CLASS_NAME" value="net.fabricmc.devlaunchinjector.Main"/>
-    <module name="ddnt.main"/>
+    <module name="kanary.main"/>
     <option name="PROGRAM_PARAMETERS" value="--username JavelordsFakers"/>
-    <option name="VM_PARAMETERS" value="-Dfabric.dli.config=D:\ddnt\.gradle\loom-cache\launch.cfg -Dfabric.dli.env=client -Dfabric.dli.main=net.fabricmc.loader.impl.launch.knot.KnotClient"/>
+    <option name="VM_PARAMETERS" value="-Dfabric.dli.config=D:\kanary\.gradle\loom-cache\launch.cfg -Dfabric.dli.env=client -Dfabric.dli.main=net.fabricmc.loader.impl.launch.knot.KnotClient"/>
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run/"/>
     <method v="2">
       <option enabled="true" name="Make"/>

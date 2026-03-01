@@ -13,7 +13,7 @@
 | **gui/ewt** | Билдер для BuiltWhiteRectangle (размер, радиус, цвета градиента и т.д.). |
 | **gui/pv** | Билдер для BuiltBorderOutline: размер, радиус, толщина/мягкость границы, цвет. |
 | **render/RectangleCache** | Кэш BuiltRectangle по (w, h, radius). `RectangleCache.b(w, h, radius)` — взять или создать прямоугольник. |
-| **gui/GuiDdntRender** | Fallback: drawRoundRect / drawRoundRectBorder через шейдер white_rectangle или квады (когда нет оригинальных билдов). |
+| **gui/GuiKanaryRender** | Fallback: drawRoundRect / drawRoundRectBorder через шейдер white_rectangle или квады (когда нет оригинальных билдов). |
 
 ## Главный экран Click GUI
 
@@ -43,9 +43,9 @@
 ## Шейдеры (assets)
 
 - `minecraft:core/rectangle` — градиентный скруглённый прямоугольник (BuiltRectangle).
-- `minecraft:core/white_rectangle` — прямоугольник с тенью и border (BuiltWhiteRectangle, GuiDdntRender).
+- `minecraft:core/white_rectangle` — прямоугольник с тенью и border (BuiltWhiteRectangle, GuiKanaryRender).
 - `minecraft:core/outline` — только обводка (BuiltBorderOutline).
 
 ---
 
-Итог: для кнопок категорий (**q**) и карточек модулей в шапке (**m**) снова используется оригинальный путь: **BuiltRectangle** из **RectangleCache** и шейдер **rectangle**, без замены на GuiDdntRender.drawRoundRect. Остальные классы не трогались.
+Итог: для кнопок категорий (**q**) и карточек модулей в шапке (**m**) снова используется оригинальный путь: **BuiltRectangle** из **RectangleCache** и шейдер **rectangle**, без замены на GuiKanaryRender.drawRoundRect. Остальные классы не трогались.

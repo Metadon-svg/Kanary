@@ -38,7 +38,7 @@ public abstract class Component implements InteractiveComponent, GuiConstants {
             return;
          }
       }
-      GuiDdntRender.drawText(matrix4f, s, x, y, size, color.getRGB());
+      GuiKanaryRender.drawText(matrix4f, s, x, y, size, color.getRGB());
    }
 
    protected void drawIcon(Matrix4f matrix4f, String pua, float x, float y, float size, Color color) {
@@ -48,7 +48,7 @@ public abstract class Component implements InteractiveComponent, GuiConstants {
    }
 
    protected void drawRoundRect(Matrix4f matrix4f, float x, float y, float w, float h, float radius, int color) {
-      GuiDdntRender.drawRoundRect(matrix4f, x, y, w, h, radius, color);
+      GuiKanaryRender.drawRoundRect(matrix4f, x, y, w, h, radius, color);
    }
    public float aP;
    public float hn;

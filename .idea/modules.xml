@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/ddnt.main.iml" filepath="$PROJECT_DIR$/.idea/modules/ddnt.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/ddnt.test.iml" filepath="$PROJECT_DIR$/.idea/modules/ddnt.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/kanary.main.iml" filepath="$PROJECT_DIR$/.idea/modules/kanary.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/kanary.test.iml" filepath="$PROJECT_DIR$/.idea/modules/kanary.test.iml" />
     </modules>
   </component>
 </project>

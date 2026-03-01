@@ -34,7 +34,7 @@ public class em extends Component {
       this.Ej.f();
       int rowTop = ((int)(f2 * 255) << 24) | 0x16161A;
       int rowBottom = ((int)(f2 * 255) << 24) | 0x1C1C22;
-      GuiDdntRender.drawRoundRectGradient(matrix4f, f, f1, HJ, BX, 6.0F, rowTop, rowTop, rowBottom, rowBottom);
+      GuiKanaryRender.drawRoundRectGradient(matrix4f, f, f1, HJ, BX, 6.0F, rowTop, rowTop, rowBottom, rowBottom);
       float f3 = this.Ej.d();
       float f4 = this.Ej.e();
       float boxX = f + f3;

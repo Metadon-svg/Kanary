@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "ddnt",
+  "id": "kanary",
   "version": "${version}",
-  "name": "DDNT",
+  "name": "Kanary",
   "description": "Fabric client mod 1.21.4",
   "environment": "client",
   "entrypoints": {

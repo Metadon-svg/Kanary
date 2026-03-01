@@ -32,12 +32,12 @@ public class jec extends Component {
       try {
          Language language = Localization.a().g();
          String s = language.getCode();
-         float f8 = render.ddnt.font.Fonts.getSize(14).getStringWidth(s);
+         float f8 = render.kanary.font.Fonts.getSize(14).getStringWidth(s);
          float f9 = f + (this.qd - f8) / 2.0F;
          float f7 = f1 + (this.aem - 14.0F) / 2.0F;
          this.drawText(matrix4f1, s, f9, f7, 14.0F, Bz);
       } catch (Exception exception) {
-         float f4 = render.ddnt.font.Fonts.getSize(14).getStringWidth("RU");
+         float f4 = render.kanary.font.Fonts.getSize(14).getStringWidth("RU");
          float f5 = f + (this.qd - f4) / 2.0F;
          float f6 = f1 + (this.aem - 14.0F) / 2.0F;
          this.drawText(matrix4f1, "RU", f5, f6, 14.0F, Bz);

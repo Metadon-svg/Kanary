@@ -90,13 +90,13 @@ public class gs extends Component {
             if (this.ww && !this.No) {
                this.drawRoundRect(matrix4f, f6 + 15.0F, f7, 177.0F, 20.0F, 4.0F, ((int)(f5 * 255) << 24) | 0x141418);
                String s1 = this.atl ? this.e(this.Mh) + "..." : "Press any button to bind...";
-               float f15 = render.ddnt.font.Fonts.getSize(13).getStringWidth(s1);
+               float f15 = render.kanary.font.Fonts.getSize(13).getStringWidth(s1);
                float f16 = f6 + (177.0F - f15) / 2.0F;
                float f17 = f7 + 3.5F + 2.0F;
                this.drawText(matrix4f, s1, f16 + 20.0F, f17 - 2.0F, 13.0F, Bz);
             } else {
                if (this.No) {
-                  float f8 = render.ddnt.font.Fonts.getSize(13).getStringWidth(this.VA);
+                  float f8 = render.kanary.font.Fonts.getSize(13).getStringWidth(this.VA);
                   float f9 = f8 + 8.0F;
                   float f10 = 21.0F;
                   float f11 = f + (this.st - f9) / 2.0F;
