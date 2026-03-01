@@ -150,15 +150,15 @@ public class mi extends Component {
       int j = Math.max(this.BJ, this.gn);
       String s = this.Jq.substring(0, i);
       String s1 = this.Jq.substring(i, j);
-      float f3 = f + render.ddnt.font.Fonts.getSize(16).getStringWidth(s);
-      float f4 = render.ddnt.font.Fonts.getSize(16).getStringWidth(s1);
+      float f3 = f + render.kanary.font.Fonts.getSize(16).getStringWidth(s);
+      float f4 = render.kanary.font.Fonts.getSize(16).getStringWidth(s1);
       this.drawRoundRect(matrix4f, f3, f1 + 2.0F, f4, 26.0F, 2.0F, ((int)(0.3F * f2 * 255) << 24) | 0x141418);
    }
 
    private float h() {
       if (!this.Jq.isEmpty() && this.Ds > 0) {
          String s = this.Jq.substring(0, Math.min(this.Ds, this.Jq.length()));
-         return render.ddnt.font.Fonts.getSize(16).getStringWidth(s);
+         return render.kanary.font.Fonts.getSize(16).getStringWidth(s);
       }
       return 0.0F;
    }

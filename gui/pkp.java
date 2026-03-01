@@ -84,13 +84,13 @@ public class pkp extends Component {
                String s = "Press any button to bind...";
                this.Er += f2 * 0.2F;
                float f15 = (float)((Math.sin(this.Er * Math.PI) + 1.0) / 2.0);
-               float f16 = render.ddnt.font.Fonts.getSize(13).getStringWidth(s);
+               float f16 = render.kanary.font.Fonts.getSize(13).getStringWidth(s);
                float f17 = f6 + (213.0F - f16) / 2.0F;
                float f18 = f7 + 3.5F + 2.0F;
                this.drawText(matrix4f, s, f17, f18 - 2.0F, 13.0F, Bz);
             } else {
                if (this.ky) {
-                  float f8 = render.ddnt.font.Fonts.getSize(13).getStringWidth(this.aok);
+                  float f8 = render.kanary.font.Fonts.getSize(13).getStringWidth(this.aok);
                   float f9 = f8 + 8.0F;
                   float f10 = 21.0F;
                   float f11 = f + (this.apj - f9) / 2.0F;

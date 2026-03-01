@@ -121,7 +121,7 @@ public class cm extends Component {
       float f6 = f - this.lz;
       int rowTop = ((int)(f2 * 255) << 24) | 0x16161A;
       int rowBottom = ((int)(f2 * 255) << 24) | 0x1C1C22;
-      GuiDdntRender.drawRoundRectGradient(matrix4f, f6, f1, this.lz, 20.0F, 5.0F, rowTop, rowTop, rowBottom, rowBottom);
+      GuiKanaryRender.drawRoundRectGradient(matrix4f, f6, f1, this.lz, 20.0F, 5.0F, rowTop, rowTop, rowBottom, rowBottom);
       if (this.aeN != null) {
          float f8 = f6 + Cb - cw;
          float f9 = f1 + (20.0F - rB) / 2.0F;

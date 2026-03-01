@@ -56,13 +56,13 @@ public class m extends Component {
 
    private String a(String s, float f) {
       if (s != null && !s.isEmpty()) {
-         float w = render.ddnt.font.Fonts.getSize(13).getStringWidth(s);
+         float w = render.kanary.font.Fonts.getSize(13).getStringWidth(s);
          if (w <= f) return s;
-         float f1 = render.ddnt.font.Fonts.getSize(13).getStringWidth("...");
+         float f1 = render.kanary.font.Fonts.getSize(13).getStringWidth("...");
          if (f1 > f) return "";
          for (int i = s.length(); i > 0; i--) {
             String s1 = s.substring(0, i);
-            float f2 = render.ddnt.font.Fonts.getSize(13).getStringWidth(s1) + f1;
+            float f2 = render.kanary.font.Fonts.getSize(13).getStringWidth(s1) + f1;
             if (f2 <= f) return s1 + "...";
          }
          return "";

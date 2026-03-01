@@ -154,15 +154,15 @@ public class gt extends Component {
       int j = Math.max(this.iL, this.zX);
       String s = this.aaa.substring(0, i);
       String s1 = this.aaa.substring(i, j);
-      float f2 = f + render.ddnt.font.Fonts.getSize(16).getStringWidth(s);
-      float f3 = render.ddnt.font.Fonts.getSize(16).getStringWidth(s1);
+      float f2 = f + render.kanary.font.Fonts.getSize(16).getStringWidth(s);
+      float f3 = render.kanary.font.Fonts.getSize(16).getStringWidth(s1);
       this.drawRoundRect(matrix4f, f2, f1 + 2.0F, f3, 26.0F, 2.0F, ((int)(0.3F * 255) << 24) | 0x141418);
    }
 
    private float e() {
       if (!this.aaa.isEmpty() && this.eF > 0) {
          String s = this.aaa.substring(0, Math.min(this.eF, this.aaa.length()));
-         return render.ddnt.font.Fonts.getSize(16).getStringWidth(s);
+         return render.kanary.font.Fonts.getSize(16).getStringWidth(s);
       } else {
          return 0.0F;
       }

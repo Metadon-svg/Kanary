@@ -10,7 +10,7 @@ import shader.ShaderResource;
 public class mz {
    private final Map<String, ShaderResource> fontAssets = new HashMap<String, ShaderResource>();
    private static final String[] FONT_NAMES = new String[]{"a", "aa", "b", "bb", "c", "icons"};
-   private static final Identifier MSDF_ASSET = Identifier.of("ddnt", "fonts/unbounded-medium-atlas.json");
+   private static final Identifier MSDF_ASSET = Identifier.of("kanary", "fonts/unbounded-medium-atlas.json");
 
    public mz() {
       ng.a();
@@ -39,7 +39,7 @@ public class mz {
       try {
          var rm = MinecraftClient.getInstance().getResourceManager();
          if (rm == null) return null;
-         var id = Identifier.of("ddnt", "fonts/" + fontName + ".json");
+         var id = Identifier.of("kanary", "fonts/" + fontName + ".json");
          var res = rm.getResource(id).orElse(null);
          if (res == null) return null;
          try (InputStream in = res.getInputStream()) {

@@ -370,9 +370,9 @@ public class ar extends sc {
                } else {
                   int top = ((int)(f5 * 255) << 24) | 0x121218;
                   int bottom = ((int)(f5 * 255) << 24) | 0x1A1A22;
-                  GuiDdntRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
+                  GuiKanaryRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
                }
-               GuiDdntRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f5 * 72) << 24) | 0xFFFFFF);
+               GuiKanaryRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f5 * 72) << 24) | 0xFFFFFF);
                String s = this.aqa.getDisplayName();
                if (s == null || s.isEmpty()) s = this.aqa.getName();
                if (s != null && !s.isEmpty()) this.drawText(matrix4f1, s, f + 10.0F, f1 + 12.0F, 16.0F, Bz);
@@ -396,7 +396,7 @@ public class ar extends sc {
                   this.asw.a(matrix4f1, f, f1 + 40.0F, f6);
                   String s1 = Localization.a().c("Здесь пока нет");
                   String s2 = Localization.a().c("настроек");
-                  var font13 = render.ddnt.font.Fonts.getSize(13);
+                  var font13 = render.kanary.font.Fonts.getSize(13);
                   float f7 = font13.getStringWidth(s1);
                   float f8 = font13.getStringWidth(s2);
                   this.drawText(matrix4f1, s1, f + (286.0F - f7) * 0.5F, f1 + 95.0F, 13.0F, hp);
@@ -424,12 +424,12 @@ public class ar extends sc {
          if (s != null && !s.isEmpty()) {
             String s1 = this.aqa.getDisplayName();
             if (s1 == null || s1.isEmpty()) s1 = this.aqa.getName();
-            float f3 = s1 != null ? render.ddnt.font.Fonts.getSize(16).getStringWidth(s1) : 0.0F;
+            float f3 = s1 != null ? render.kanary.font.Fonts.getSize(16).getStringWidth(s1) : 0.0F;
             boolean flag = s.equals("None");
             String s2 = flag ? "j" : s;
             float f4 = flag ? 18.0F : 13.0F;
             float f5 = flag && this.iconFontOrNull != null
-               ? this.iconFontOrNull.c(GuiIconChars.ICON_J, f4) : render.ddnt.font.Fonts.getSize((int)f4).getStringWidth(s2);
+               ? this.iconFontOrNull.c(GuiIconChars.ICON_J, f4) : render.kanary.font.Fonts.getSize((int)f4).getStringWidth(s2);
             float f6 = Math.max(20.0F, f5 + 8.0F);
             float f7 = 20.0F;
             float f8 = f + 10.0F + f3 + 10.0F;
@@ -491,7 +491,7 @@ public class ar extends sc {
             } else {
                String label = s;
                if (labelMaxW > 0.0F) {
-                  var font13 = render.ddnt.font.Fonts.getSize(13);
+                  var font13 = render.kanary.font.Fonts.getSize(13);
                   if (font13.getStringWidth(label) > labelMaxW) {
                      for (int k = label.length(); k > 0; k--) {
                         String t = label.substring(0, k) + "...";

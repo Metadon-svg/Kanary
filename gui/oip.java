@@ -101,8 +101,8 @@ public class oip extends Component {
 
          int top = ((int)(f4 * 255) << 24) | 0x121218;
          int bottom = ((int)(f4 * 255) << 24) | 0x1A1A22;
-         GuiDdntRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
-         GuiDdntRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f4 * 80) << 24) | 0xFFFFFF);
+         GuiKanaryRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
+         GuiKanaryRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f4 * 80) << 24) | 0xFFFFFF);
          this.drawText(matrix4f1, this.ail, f + 10.0F, f1 + 12.0F, 15.0F, Bz);
          this.adh.a(matrix4f1, f, f1 + 40.0F, f4);
          this.e(matrix4f1, f, f1, f4);

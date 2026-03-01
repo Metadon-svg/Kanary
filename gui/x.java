@@ -106,7 +106,7 @@ public class x extends Component {
    private void g() {
       float f = 0.0F;
       int i = 0;
-      var font13 = render.ddnt.font.Fonts.getSize(13);
+      var font13 = render.kanary.font.Fonts.getSize(13);
       for (int j = this.asr.size(); i < j; i++) {
          float f1 = font13.getStringWidth(this.f(this.asr.get(i)));
          if (f1 > f) {
@@ -126,7 +126,7 @@ public class x extends Component {
    }
 
    private void h() {
-      float f = render.ddnt.font.Fonts.getSize(13).getStringWidth(this.f(this.aoz));
+      float f = render.kanary.font.Fonts.getSize(13).getStringWidth(this.f(this.aoz));
       if (f < 1.0F) f = 80.0F;
       this.lR = 8.0F + f + 10.0F + 8.0F + 15.0F;
       this.qd = this.lR;
@@ -178,7 +178,7 @@ public class x extends Component {
       float f4 = f - this.lR;
       int top = ((int)(f3 * 255) << 24) | 0x16161A;
       int bottom = ((int)(f3 * 255) << 24) | 0x1C1C22;
-      GuiDdntRender.drawRoundRectGradient(matrix4f, f4, f1, this.lR, this.aem, 5.0F, top, top, bottom, bottom);
+      GuiKanaryRender.drawRoundRectGradient(matrix4f, f4, f1, this.lR, this.aem, 5.0F, top, top, bottom, bottom);
       String s = this.f(this.aoz);
       this.drawText(matrix4f, s, f4 + 4.0F, f1 + 2.0F, 13.0F, aeq);
       float f5 = f4 + this.lR - 10.0F - 8.0F;
@@ -189,7 +189,7 @@ public class x extends Component {
       this.aiD.translate(f7, f8, 0.0F);
       this.aiD.rotateZ((float)Math.toRadians(this.auk * 180.0F));
       this.aiD.translate(-f7, -f8, 0.0F);
-      GuiDdntRender.drawText(this.aiD, "Y", f5, f6, 8.0F, Bz.getRGB());
+      GuiKanaryRender.drawText(this.aiD, "Y", f5, f6, 8.0F, Bz.getRGB());
       if ((this.awh || this.auk > 0.01F) && !this.azZ) {
          this.l(matrix4f, f, f1, f3);
       }
@@ -207,7 +207,7 @@ public class x extends Component {
          float f9 = f2 * f4;
          int ct = ((int)(f9 * 255) << 24) | 0x16161A;
          int cb = ((int)(f9 * 255) << 24) | 0x1C1C22;
-         GuiDdntRender.drawRoundRectGradient(matrix4f, f5, f8, this.nN, this.aga, 5.0F, ct, ct, cb, cb);
+         GuiKanaryRender.drawRoundRectGradient(matrix4f, f5, f8, this.nN, this.aga, 5.0F, ct, ct, cb, cb);
          float f10 = 6.0F;
          float f11 = this.aga - f10 * 2.0F;
          efj.a(0.0F, 0.0F, this.nN, f11, this.cM, this.Lp + f5 * this.cM, this.Kp + (f8 + f10) * this.cM);

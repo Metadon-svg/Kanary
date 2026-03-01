@@ -116,9 +116,9 @@ public class v {
             if (this.afa != null) {
                BuiltText bt = TextCache.a(this.afa, s, f14, pt);
                if (bt != null) bt.a(matrix4f, f15, f13, alpha);
-               else GuiDdntRender.drawText(matrix4f, s, f15, f13, f14, pt.getRGB());
+               else GuiKanaryRender.drawText(matrix4f, s, f15, f13, f14, pt.getRGB());
             } else {
-               GuiDdntRender.drawText(matrix4f, s, f15, f13, f14, pt.getRGB());
+               GuiKanaryRender.drawText(matrix4f, s, f15, f13, f14, pt.getRGB());
             }
             f13 += f14 * 1.2F;
          }

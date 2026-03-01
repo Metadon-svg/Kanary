@@ -42,7 +42,7 @@ public class pl extends Component {
          if ("None".equals(s) && this.iconFontOrNull != null) {
             f = this.iconFontOrNull.c(GuiIconChars.ICON_J, 11.0F);
          } else {
-            f = render.ddnt.font.Fonts.getSize(11).getStringWidth(s);
+            f = render.kanary.font.Fonts.getSize(11).getStringWidth(s);
          }
          if (f < 1.0F) f = 50.0F;
          this.Gy = Math.max(30.0F, f + 16.0F);
@@ -94,7 +94,7 @@ public class pl extends Component {
       Matrix4f matrix4f1 = this.d(matrix4f, f, f1, this.WE.d());
       int rt = ((int)(f3 * 255) << 24) | 0x16161A;
       int rb = ((int)(f3 * 255) << 24) | 0x1C1C22;
-      GuiDdntRender.drawRoundRectGradient(matrix4f1, f, f1, this.Gy, 21.0F, 5.0F, rt, rt, rb, rb);
+      GuiKanaryRender.drawRoundRectGradient(matrix4f1, f, f1, this.Gy, 21.0F, 5.0F, rt, rt, rb, rb);
       float f5 = 11.0F;
       if ("None".equals(this.Eq) && this.iconFontOrNull != null) {
          float iconW = this.iconFontOrNull.c(GuiIconChars.ICON_J, f5);
@@ -102,7 +102,7 @@ public class pl extends Component {
          float f7 = f1 + (21.0F - f5) * 0.5F - 1.0F;
          this.drawIcon(matrix4f1, GuiIconChars.ICON_J, f6, f7, f5, Bz);
       } else {
-         float f4 = render.ddnt.font.Fonts.getSize(11).getStringWidth(this.Eq);
+         float f4 = render.kanary.font.Fonts.getSize(11).getStringWidth(this.Eq);
          float f6 = f + (this.Gy - f4) / 2.0F;
          float f7 = f1 + (21.0F - f5) / 2.0F;
          this.drawText(matrix4f1, this.Eq, f6, f7 - 1.0F, 11.0F, Bz);

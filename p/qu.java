@@ -21,7 +21,7 @@ import render.ShaderUtil;
 import shader.ShaderResource;
 
 public class qu {
-   private static final Identifier FALLBACK_ATLAS = Identifier.of("ddnt", "fonts/unbounded-medium-atlas.png");
+   private static final Identifier FALLBACK_ATLAS = Identifier.of("kanary", "fonts/unbounded-medium-atlas.png");
    private String name = "?";
    private String dataFileName;
    private Identifier atlasIdentifier;
@@ -100,7 +100,7 @@ public class qu {
                object = null;
                if (this.dataFileName != null) {
                   try {
-                     Identifier assetAtlas = Identifier.of("ddnt", "fonts/" + this.dataFileName + ".png");
+                     Identifier assetAtlas = Identifier.of("kanary", "fonts/" + this.dataFileName + ".png");
                      var rm = MinecraftClient.getInstance().getResourceManager();
                      if (rm != null) {
                         var res = rm.getResource(assetAtlas).orElse(null);

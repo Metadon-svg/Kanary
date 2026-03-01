@@ -206,8 +206,8 @@ public class hc extends Component {
 
          int top = ((int)(f4 * 255) << 24) | 0x121218;
          int bottom = ((int)(f4 * 255) << 24) | 0x1A1A22;
-         GuiDdntRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
-         GuiDdntRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f4 * 72) << 24) | 0xFFFFFF);
+         GuiKanaryRender.drawRoundRectGradient(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, top, top, bottom, bottom);
+         GuiKanaryRender.drawRoundRectBorder(matrix4f1, f, f1, 286.0F, 201.0F, 8.0F, ((int)(f4 * 72) << 24) | 0xFFFFFF);
          String s = this.Jx == lb.l ? Localization.a().c("Выбор блока") : this.uu;
          this.drawText(matrix4f1, s, f + 10.0F, f1 + 12.0F, 15.0F, Bz);
          this.drawRoundRect(matrix4f1, f, f1 + 40.0F, 286.0F, 0.8F, 8.0F, ((int)(f4 * 255) << 24) | 0x181820);
@@ -252,7 +252,7 @@ public class hc extends Component {
 
       this.drawRoundRect(matrix4f, f3, f4, 266.0F, 22.0F, 4.0F, ((int)(f2 * 255) << 24) | 0x141418);
       String addText = Localization.a().c("Добавить блок");
-      float f6 = render.ddnt.font.Fonts.getSize(13).getStringWidth(addText);
+      float f6 = render.kanary.font.Fonts.getSize(13).getStringWidth(addText);
       this.drawText(matrix4f, addText, f3 + f5 / 2.0F - f6 / 2.0F, f4 + 5.0F, 13.0F, Bz);
    }
 
@@ -264,7 +264,7 @@ public class hc extends Component {
       Color color = this.xv.isEmpty() ? hp : Bz;
       this.drawText(matrix4f, s, f3 + 8.0F, f4 + 8.0F, 13.0F, color);
       if (this.cs && System.currentTimeMillis() % 1000L < 500L) {
-         float f5 = f3 + 8.0F + render.ddnt.font.Fonts.getSize(13).getStringWidth(this.xv);
+         float f5 = f3 + 8.0F + render.kanary.font.Fonts.getSize(13).getStringWidth(this.xv);
          this.drawText(matrix4f, "|", f5, f4 + 8.0F, 13.0F, Bz);
       }
    }

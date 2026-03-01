@@ -34,7 +34,7 @@ public class ClientMain implements ClientModInitializer {
          this.setup();
       } catch (Throwable t) {
          instance = this;
-         LogManager.getLogger(ClientMain.class).warn("DDNT setup failed (native unavailable), mod running with minimal state", t);
+         LogManager.getLogger(ClientMain.class).warn("Kanary setup failed (native unavailable), mod running with minimal state", t);
       }
    }
 

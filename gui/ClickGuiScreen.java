@@ -359,7 +359,7 @@ public class ClickGuiScreen extends Screen {
             this.enableScissor(minecraftclient);
             drawcontext.getMatrices().push();
             this.applyGuiTransform(drawcontext);
-            GuiDdntRender.begin(drawcontext.getMatrices());
+            GuiKanaryRender.begin(drawcontext.getMatrices());
             Matrix4f matrix4f1 = drawcontext.getMatrices().peek().getPositionMatrix();
             double[] adouble = this.scaleMousePosition(i, j);
             this.amo.h(this.cA, this.Vd, this.azW);
@@ -367,7 +367,7 @@ public class ClickGuiScreen extends Screen {
             this.renderComponents(matrix4f1, adouble[0], adouble[1], f);
             this.updateTooltipFromHover(adouble[0], adouble[1]);
             this.od.c();
-            GuiDdntRender.end();
+            GuiKanaryRender.end();
             drawcontext.getMatrices().pop();
             GL11.glDisable(3089);
             this.renderTooltip(drawcontext.getMatrices().peek().getPositionMatrix());
@@ -385,7 +385,7 @@ public class ClickGuiScreen extends Screen {
             this.vv = j;
             this.Wr = flag;
             this.ra = new br().a(i + 50.0F, j + 50.0F).a();
-            this.yk = flag ? new hvg().a(new Size((float)i, (float)j)).e(10.0F).a() : null;
+            this.yk = flag ? new hvg().a(new Size((float)i, (float)j)).e(5.0F).a() : null;
          }
 
          float f = 0.3F * this.ayw;
@@ -468,8 +468,8 @@ public class ClickGuiScreen extends Screen {
 
    private void renderBackground(Matrix4f matrix4f) {
       this.Sg.a(matrix4f, 0.0F, 0.0F, this.ayw);
-      this.auW.a(matrix4f, 0.0F, 60.0F, this.ayw);
-      this.Ei.a(matrix4f, 200.0F, 0.0F, this.ayw);
+      // this.auW.a(matrix4f, 0.0F, 60.0F, this.ayw);
+      // this.Ei.a(matrix4f, 200.0F, 0.0F, this.ayw);
    }
 
    private void renderComponents(Matrix4f matrix4f, double d0, double d1, float f) {
@@ -510,7 +510,7 @@ public class ClickGuiScreen extends Screen {
       if (builttext != null) {
          builttext.a(matrix4f, f4 - 25.0F, f5 - 25.0F, this.ayw);
       } else {
-         GuiDdntRender.drawText(matrix4f, s, f4 - 25.0F, f5 - 25.0F, f, 0x80FFFFFF);
+         GuiKanaryRender.drawText(matrix4f, s, f4 - 25.0F, f5 - 25.0F, f, 0x80FFFFFF);
       }
    }
 

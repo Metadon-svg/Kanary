@@ -7,7 +7,7 @@ import core.Localization;
 import data.Position;
 import font.MSDFFont;
 import gui.GuiConstants;
-import gui.GuiDdntRender;
+import gui.GuiKanaryRender;
 import java.awt.Color;
 import java.util.HashMap;
 import java.util.function.Supplier;
@@ -275,7 +275,7 @@ public abstract class HudComponent implements GuiConstants {
          }
       }
       int a = (int)(alpha * 255) & 0xFF;
-      GuiDdntRender.drawText(matrix4f, s, x, y, size, (a << 24) | (color.getRGB() & 0x00FFFFFF));
+      GuiKanaryRender.drawText(matrix4f, s, x, y, size, (a << 24) | (color.getRGB() & 0x00FFFFFF));
    }
 
    public void setPosition(float f, float f1) {

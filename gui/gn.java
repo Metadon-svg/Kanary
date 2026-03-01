@@ -35,7 +35,7 @@ public class gn extends Component {
       Matrix4f matrix4f1 = f3 != 1.0F ? this.b(matrix4f, f, f1, f3) : matrix4f;
       this.drawRoundRect(matrix4f1, f, f1, 100.0F, 20.0F, 4.0F, ((int)(f2 * 255) << 24) | 0x141418);
       String s = this.a();
-      float f4 = render.ddnt.font.Fonts.getSize(13).getStringWidth(s);
+      float f4 = render.kanary.font.Fonts.getSize(13).getStringWidth(s);
       float f5 = f + (100.0F - f4) / 2.0F;
       float f7 = f1 + (20.0F - 13.0F) / 2.0F - 1.0F;
       this.drawText(matrix4f1, s, f5, f7, 13.0F, Bz);
