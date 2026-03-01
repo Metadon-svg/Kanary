@@ -1,0 +1,44 @@
+                #version 150
+
+                float rdist(vec2 pos, vec2 size, vec4 radius) {
+                    radius.xy = (pos.x > 0.0) ? radius.xy : radius.wz;
+                    radius.x  = (pos.y > 0.0) ? radius.x : radius.y;
+
+                    vec2 v = abs(pos) - size + radius.x;
+                    return min(max(v.x, v.y), 0.0) + length(max(v, 0.0)) - radius.x;
+                }
+
+                float ralpha(vec2 size, vec2 coord, vec4 radius, float smoothness) {
+                    vec2 center = size * 0.5;
+                    float dist = rdist(center - (coord * size), center - 1.0, radius);
+                    return 1.0 - smoothstep(1.0 - smoothness, 1.0, dist);
+                }
+
+                const vec2[4] RECT_VERTICES_COORDS = vec2[] (
+                    vec2(0.0, 0.0),
+                    vec2(0.0, 1.0),
+                    vec2(1.0, 1.0),
+                    vec2(1.0, 0.0)
+                );
+
+                vec2 rvertexcoord(int id) {
+                    return RECT_VERTICES_COORDS[id % 4];
+                }
+
+in vec3 Position;
+in vec4 Color;
+
+uniform mat4 ModelViewMat;
+uniform mat4 ProjMat;
+
+out vec2 FragCoord;
+out vec2 TexCoord;
+out vec4 FragColor;
+
+void main() {
+    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+
+    FragCoord = rvertexcoord(gl_VertexID);
+    TexCoord = gl_Position.xy * 0.5 + 0.5;
+    FragColor = Color;
+}

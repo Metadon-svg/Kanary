@@ -1,0 +1,74 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'java'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://maven.fabricmc.net/' }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filteringCharset 'UTF-8'
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    // withSourcesJar() disabled: java.srcDirs = ['.'] causes sourcesJar to fail hashing (rootSpec)
+}
+
+jar {
+    from('LICENSE') {
+        rename { "${it}_${project.base.archivesName.get()}" }
+    }
+}
+
+
+sourceSets {
+    main {
+        java.srcDirs = ['.']
+        resources.srcDirs = ['src/main/resources']
+    }
+}
+
+tasks.named('compileJava') {
+    dependsOn(tasks.named('processResources'), tasks.named('processIncludeJars'))
+}
+
+afterEvaluate {
+    def downloadAssets = tasks.findByName('downloadAssets')
+    if (downloadAssets != null) {
+        tasks.named('compileJava').configure { it.dependsOn(downloadAssets) }
+    }
+}
+
+loom {
+    runs {
+        client {
+            client()
+            setConfigName('Fabric Client')
+            runDir 'run'
+            programArgs '--username', 'DarknessForest'
+        }
+    }
+}
+

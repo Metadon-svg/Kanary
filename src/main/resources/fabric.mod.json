@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "ddnt",
+  "version": "${version}",
+  "name": "DDNT",
+  "description": "Fabric client mod 1.21.4",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["core.ClientMain"]
+  }
+}

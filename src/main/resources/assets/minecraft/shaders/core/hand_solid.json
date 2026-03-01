@@ -1,0 +1,17 @@
+{
+    "vertex": "minecraft:core/hand_solid",
+    "fragment": "minecraft:core/hand_solid",
+    "samplers": [
+        { "name": "Sampler0" },
+        { "name": "Sampler1" }
+    ],
+    "uniforms": [
+        { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "Resolution", "type": "float", "count": 2, "values": [ 1920.0, 1080.0 ] },
+        { "name": "Color1", "type": "float", "count": 3, "values": [ 1.0, 0.5, 0.3 ] },
+        { "name": "Color2", "type": "float", "count": 3, "values": [ 0.3, 0.5, 1.0 ] },
+        { "name": "EffectAlpha", "type": "float", "count": 1, "values": [ 1.0 ] }
+    ]
+}
